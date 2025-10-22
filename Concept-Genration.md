@@ -1,4 +1,4 @@
-1.Functions from clients and user perspective
+# 1.Functions from clients and user perspective
 | Sl. No | Functions from User Perspective | Functions from Client Perspective |
 |---|---|---|
 | 1 | filppers to control the ball play | Accepts user input |
@@ -21,7 +21,7 @@
 | 18 |  |  |
 
 
-Morphological chart
+## Morphological chart
 
 | Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 |---|---|---|---|---|---|
@@ -32,7 +32,7 @@ Morphological chart
 | 5 | Buzzers and alarams | Tilt Alaram | Ball Lost/drain Alaram | Bonus/Achievment Alaram | Multiball/Special Event |
 | 6 | Themes | Adventures/Fancy | Sports Themes | Space/Sci-Fi Themes | Horror/Halloween Themes |
 
-Function Tree
+### Function Tree
 
 ![Function Tree](https://github.com/user-attachments/assets/3b68980b-01d4-4cbe-90ab-ef7486ddaf24)
 
