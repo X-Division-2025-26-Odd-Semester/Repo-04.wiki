@@ -27,9 +27,9 @@
 | 3 | Sound Effect | Electro Mechanical Bells | Electronic Sound System | Mechanical Sounds | Dynamic Sound Effects |
 | 4| Rewards | Score Points | Extra Points | Light and Sound Effects | Replay/Free Game |
 | 5 | Buzzers and alarams | Tilt Alaram | Ball Lost/drain Alaram | Bonus/Achievment Alaram | Multiball/Special Event |
-| 6 | Themes | Adventures/Fancy | Sports Themes | Space/Sci-Fi Themes | Horror/Halloween Themes 
+| 6 | Themes | Adventures/Fancy | Sports Themes | Space/Sci-Fi Themes | Horror/Halloween Theme
 
-###3.Function Tree
+### **3.Function Tree**
 
 ![Function Tree](https://github.com/user-attachments/assets/3b68980b-01d4-4cbe-90ab-ef7486ddaf24)
 
