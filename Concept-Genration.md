@@ -19,10 +19,7 @@
 | 16 |  | . |
 | 17 |  |  |
 | 18 |  |  |
-
-
-**##2.Morphological chart**
-
+## 2.**morphological chart**
 | Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 |---|---|---|---|---|---|
 | 1 | Display System | Manually | Visual Display | Auditory Display | Tactile(Haptic) Display |
@@ -32,7 +29,7 @@
 | 5 | Buzzers and alarams | Tilt Alaram | Ball Lost/drain Alaram | Bonus/Achievment Alaram | Multiball/Special Event |
 | 6 | Themes | Adventures/Fancy | Sports Themes | Space/Sci-Fi Themes | Horror/Halloween Themes 
 
-**###3.Function Tree**
+###3.Function Tree
 
 ![Function Tree](https://github.com/user-attachments/assets/3b68980b-01d4-4cbe-90ab-ef7486ddaf24)
 
