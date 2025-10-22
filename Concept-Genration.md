@@ -15,10 +15,10 @@
 | 12 |  |Increase in number of balls as level upgrade. |
 | 13 |  | Kickers and slingshots are rubber pads that propel the ball. |
 | 14 |  | Reward after hitting a particular target |
-| 15 |  |Indication after game is completed|
-| 16 |  | . |
-| 17 |  |  |
-| 18 |  |  |
+| 15 |  |Scisor lift ball raiser|
+| 16 |  | indication of new level |
+| 17 |  |indication of loss of life  |
+| 18 |  |indication of game completion  |
 ##    2.**morphological chart**
 | Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 |---|---|---|---|---|---|
@@ -30,7 +30,7 @@
 | 6 | Themes | Adventures/Fancy | Sports Themes | Space/Sci-Fi Themes | Horror/Halloween Theme
 
 ### **3.Function Tree**
+<img width="1016" height="786" alt="22 10 2025_22 16 40_REC" src="https://github.com/user-attachments/assets/f239ec1d-d1db-4e56-841e-03adf7249034" />
 
-![Function Tree](https://github.com/user-attachments/assets/3b68980b-01d4-4cbe-90ab-ef7486ddaf24)
 
 
