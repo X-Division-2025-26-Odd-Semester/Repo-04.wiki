@@ -1,4 +1,4 @@
-# 1.Functions from clients and user perspective
+#     1.Functions from clients and user perspective
 | Sl. No | Functions from User Perspective | Functions from Client Perspective |
 |---|---|---|
 | 1 | filppers to control the ball play | Accepts user input |
@@ -19,7 +19,7 @@
 | 16 |  | . |
 | 17 |  |  |
 | 18 |  |  |
-## 2.**morphological chart**
+##    2.**morphological chart**
 | Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 |---|---|---|---|---|---|
 | 1 | Display System | Manually | Visual Display | Auditory Display | Tactile(Haptic) Display |
