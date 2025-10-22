@@ -30,7 +30,9 @@
 | 6 | Themes | Adventures/Fancy | Sports Themes | Space/Sci-Fi Themes | Horror/Halloween Theme
 
 ### **3.Function Tree**
-<img width="1016" height="786" alt="22 10 2025_22 16 40_REC" src="https://github.com/user-attachments/assets/f239ec1d-d1db-4e56-841e-03adf7249034" />
+<img width="1016" height="792" alt="22 10 2025_22 49 51_REC" src="https://github.com/user-attachments/assets/10dd9429-5003-4542-baf1-72779f277f84" />
+
+
 
 
 
